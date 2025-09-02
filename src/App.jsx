@@ -1,5 +1,5 @@
 import { Route, Routes } from "react-router-dom";
-import Home from "./home.jsx";
+import Home from "./Home.jsx";
 import Director from "./Directory.jsx";
 import "./index.css"
 import Logo from "./assets/logo.png";
